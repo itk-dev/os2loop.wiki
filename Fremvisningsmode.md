@@ -1,2 +1,0 @@
-En bruger med rollen Brugeradministrator kan logge ind som brugere med andre rettigheder.
-Dette gøres ved at tilgå /admin/people, fremsøge den rette rolle og vælge 'masquerade as' ud for den ønskede rettighed 
