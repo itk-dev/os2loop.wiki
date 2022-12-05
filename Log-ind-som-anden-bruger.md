@@ -12,4 +12,4 @@ For at afslutte maskeraden tilgås `/unmask`, dvs. fx <https://emnemodul.sundhed
 
 # Tildeling af brugerroller
 
-Brugerroller tildeles via “[BAM](http://bam/)” af den lokale BAM-administrator. Rollen “Brugeradministrator” i Loop hedder “ GG-Rolle-B2C-Loop-UserAdministrator-Prod” i BAM.
+Brugerroller tildeles via “[BAM](http://bam/)” af den lokale BAM-administrator. Rollen “Brugeradministrator” i Loop hedder “GG-Rolle-B2C-Loop-UserAdministrator-Prod” i BAM.
