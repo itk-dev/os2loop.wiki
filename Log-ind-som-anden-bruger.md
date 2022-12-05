@@ -1,4 +1,4 @@
-Brugere med rollen “Brugeradministrator” kan logge ind som andre brugere, fx for at hvordan et dokument vises for en given bruger.
+Brugere med rollen “Brugeradministrator” kan logge ind som andre brugere, fx for at se hvordan et dokument vises for en given bruger.
 
 På brugerlisten (`/admin/people`) fremsøges den bruger man vil logge ind som og så vælges “Masquerade as”:
 
