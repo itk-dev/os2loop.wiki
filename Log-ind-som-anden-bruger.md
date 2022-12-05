@@ -8,4 +8,4 @@ og man bliver logget ind som den valgte bruger:
 
 <img width="1792" alt="Screenshot 2022-12-05 at 14 15 45" src="https://user-images.githubusercontent.com/11267554/205646482-add9f8f8-1c76-4866-af29-c5c0c49d92ff.png">
 
-For at afslutte maskeraden tilgås `/unmask`, fx <https://loop.sundhedogomsorg.dk/unmask>.
+For at afslutte maskeraden tilgås `/unmask`, dvs. fx <https://emnemodul.sundhedogomsorg.dk/unmask>, <https://loop.sundhedogomsorg.dk/unmask> eller <https://risikataloop.sundhedogomsorg.dk/unmask>.
