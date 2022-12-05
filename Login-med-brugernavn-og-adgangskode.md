@@ -10,4 +10,4 @@ En bruger der skal kunne logge ind med brugernavn og adgangskode oprettes på f�
 
 Brugeren modtager nu en e-mail med en engangs-login-url og kan via denne sætte en adgangskode.
 
-Hvis “Show Drupal login” er markeret på `/admin/config/os2loop/os2loop_user_login/settings` skal brugen efterfølgende gå til `/user/login` for at logge ind og ellers til `/user/login#drupal-login`.
+Hvis “Show Drupal login” er markeret på `/admin/config/os2loop/os2loop_user_login/settings` skal brugeren efterfølgende gå til `/user/login` for at logge ind og ellers til `/user/login#drupal-login`.
